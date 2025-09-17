@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/#MyAssets/_Modules/Loading screen/Splash.unity
+    guid: 52b08e1a4e3bfc4499504a668aec4349
+  - enabled: 1
+    path: Assets/#MyAssets/_Modules/_Main menu/Main menu.unity
+    guid: 3aa22f607fb3f7e419c7de85addc4fb1
+  - enabled: 1
+    path: Assets/#MyAssets/_Modules/_Gameplay base/Gameplay.unity
+    guid: 73c99f6c9a0b8994f849d66b42afbee1
+  - enabled: 1
+    path: Assets/#MyAssets/_Modules/Gameplay/Recipe view.unity
+    guid: ea701096719f3b34eb105fc98ee7ece0
+  m_configObjects: {}

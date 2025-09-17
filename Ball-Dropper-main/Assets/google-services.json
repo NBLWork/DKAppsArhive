@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297466015127",
+    "project_id": "ball-dropper-d4b15",
+    "storage_bucket": "ball-dropper-d4b15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297466015127:android:d0ce2071520bcd4242a8d2",
+        "android_client_info": {
+          "package_name": "com.InfernalSpireStudios.BallDropper"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAODJRpnivQCBBaEV9v5jJRrHPLNFy3eGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

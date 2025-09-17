@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10067d28fb5771d498d71ddff7b8f908, type: 3}
+  m_Name: Smoked Salmon and Cream Cheese Bites
+  m_EditorClassIdentifier: 
+  ingredients:
+  - Smoked salmon slices
+  - 100g cream cheese
+  - Fresh dill
+  - Capers (optional)
+  - Cucumber slices
+  description: '1. Spread cream cheese on smoked salmon slices
+
+    2. Sprinkle with
+    dill and capers
+
+    3. Roll up and place on cucumber slices'

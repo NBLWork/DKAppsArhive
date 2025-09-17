@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">367627533582</string>
+  <string name="google_storage_bucket" translatable="false">plinko-bounce-gate.firebasestorage.app</string>
+  <string name="project_id" translatable="false">plinko-bounce-gate</string>
+  <string name="google_api_key" translatable="false">AIzaSyD_Nf7G9wWWWAe2b-CJ6NCcLUPklVoRL14</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD_Nf7G9wWWWAe2b-CJ6NCcLUPklVoRL14</string>
+  <string name="google_app_id" translatable="false">1:367627533582:android:b5769fdcb8f8689f142b5f</string>
+</resources>

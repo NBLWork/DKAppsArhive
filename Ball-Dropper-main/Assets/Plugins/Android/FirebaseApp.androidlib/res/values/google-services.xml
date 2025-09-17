@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">297466015127</string>
+  <string name="google_storage_bucket" translatable="false">ball-dropper-d4b15.firebasestorage.app</string>
+  <string name="project_id" translatable="false">ball-dropper-d4b15</string>
+  <string name="google_api_key" translatable="false">AIzaSyAODJRpnivQCBBaEV9v5jJRrHPLNFy3eGA</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAODJRpnivQCBBaEV9v5jJRrHPLNFy3eGA</string>
+  <string name="google_app_id" translatable="false">1:297466015127:android:d0ce2071520bcd4242a8d2</string>
+</resources>

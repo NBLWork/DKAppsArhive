@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "157616322109",
+    "project_id": "cookbook-corner",
+    "storage_bucket": "cookbook-corner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157616322109:android:2616992f515b88e364dc54",
+        "android_client_info": {
+          "package_name": "com.ObsidianRidgeSystems.CookBookCorner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjLeIlKH6irnYuaaPc7ybNooJmQblGV18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

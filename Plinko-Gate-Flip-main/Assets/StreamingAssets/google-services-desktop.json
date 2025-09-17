@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "456599420154",
+    "project_id": "plinko-gate-flip",
+    "storage_bucket": "plinko-gate-flip.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456599420154:android:39104d54df4156ea4edd43",
+        "android_client_info": {
+          "package_name": "com.ClockworkHarmony.PlinkoGateFlip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4nzjZ01PazFzIHYZH8CwPQoPXQCQpeb8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

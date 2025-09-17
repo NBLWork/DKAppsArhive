@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63363961272",
+    "project_id": "plinko-wall-bounce",
+    "storage_bucket": "plinko-wall-bounce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63363961272:android:b3da45d53c977e6ecdff4d",
+        "android_client_info": {
+          "package_name": "com.WarpdriveWalrus.PlinkoWallBounce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAttWPxk967getTf5dEoKVvtG_qGF1l-ow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

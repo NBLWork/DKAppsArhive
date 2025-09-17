@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10067d28fb5771d498d71ddff7b8f908, type: 3}
+  m_Name: Spinach and Feta Stuffed Mushrooms
+  m_EditorClassIdentifier: 
+  ingredients:
+  - Button mushrooms
+  - 1 cup spinach, chopped
+  - 1/2 cup feta cheese, crumbled
+  - 2 cloves garlic, minced
+  - Olive oil
+  description: "1. Preheat oven to 180\xB0C (350\xB0F)\n2. Remove stems from mushrooms
+    and chop them finely\n3. Saut\xE9 spinach, mushroom stems, and garlic in olive
+    oil until soft\nMix with feta cheese and fill mushroom caps\nBake for 15-20 minutes"

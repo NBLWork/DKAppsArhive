@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10067d28fb5771d498d71ddff7b8f908, type: 3}
+  m_Name: Mini Caprese Salad Skewers
+  m_EditorClassIdentifier: 
+  ingredients:
+  - 1 ripe avocado
+  - 2 slices of whole-grain bread
+  - Cherry tomatoes, halved
+  - Salt and pepper
+  - Olive oil
+  - Fresh lemon juice
+  description: '1. Toast the bread slices
+
+    2. Mash the avocado and spread it
+    on the toast
+
+    3. Top with cherry tomatoes, a drizzle of olive oil, a squeeze
+    of lemon juice, and salt and pepper'

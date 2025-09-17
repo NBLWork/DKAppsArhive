@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367627533582",
+    "project_id": "plinko-bounce-gate",
+    "storage_bucket": "plinko-bounce-gate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367627533582:android:b5769fdcb8f8689f142b5f",
+        "android_client_info": {
+          "package_name": "com.CactusCollider.PlinkoBounceGate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_Nf7G9wWWWAe2b-CJ6NCcLUPklVoRL14"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

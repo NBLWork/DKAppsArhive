@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd9a1d3445797bc408f68bfcee7ccbe2, type: 3}
+  m_Name: My project settings
+  m_EditorClassIdentifier: 
+  gameplaySettings: {fileID: 11400000, guid: 3955f194c43f9a445919e9fbb31bc81d, type: 2}
+  targetSdkVersion: 34
+  version: 1.0
+  bundleVersionCode: 1
+  appName: Plinko Ricochet Ball
+  company: Circuit Safari
+  packageName: com.CircuitSafari.PlinkoRicochetBall
+  icon: {fileID: 2800000, guid: 465a35aeb2779b3419c17d8e7330fd30, type: 3}
+  devKey: 
+  config: 
+  privacyPolicy: https://plinkoricochetball.com/privacy-policy.html
+  keyStorePassword: f43T7b#%f
+  build: Release build set

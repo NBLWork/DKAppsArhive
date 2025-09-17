@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd9a1d3445797bc408f68bfcee7ccbe2, type: 3}
+  m_Name: My project settings
+  m_EditorClassIdentifier: 
+  gameplaySettings: {fileID: 11400000, guid: 3955f194c43f9a445919e9fbb31bc81d, type: 2}
+  targetSdkVersion: 34
+  version: 1.0
+  bundleVersionCode: 1
+  appName: Blazing Run
+  company: BioMech Realms
+  packageName: com.BioMechRealms.BlazingRun
+  icon: {fileID: 2800000, guid: 429e10be5b535ba40a10fff8a6aa73fc, type: 3}
+  devKey: 
+  config: 
+  privacyPolicy: https://blazingrun.com/privacy-policy.html
+  keyStorePassword: R8P8mVm.bMu6
+  build: Release build set

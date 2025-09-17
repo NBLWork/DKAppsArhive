@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623377670053",
+    "project_id": "plinko-ricochet-ball",
+    "storage_bucket": "plinko-ricochet-ball.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623377670053:android:78a378a893472fffda124c",
+        "android_client_info": {
+          "package_name": "com.CircuitSafari.PlinkoRicochetBall"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMnxRGxWySTZIXwEodR1ee0BSzY5D4kgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
