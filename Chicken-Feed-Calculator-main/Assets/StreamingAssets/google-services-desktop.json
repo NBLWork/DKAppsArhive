@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "784230396914",
+    "project_id": "chicken-feed-calculator",
+    "storage_bucket": "chicken-feed-calculator.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784230396914:ios:0b77568f32713696e5b16b",
+        "android_client_info": {
+          "package_name": "com.FarmLogsPro.ChickenFeedCalculator"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO40AE0Qvbu2gR0cTGvTpVjC12voVFzyc"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffc0f9ae3949bcb4c8b1b32d5979a178, type: 3}
+  m_Name: Spawner Config
+  m_EditorClassIdentifier: 
+  positionStrategy: {fileID: 11400000, guid: 434aa39e34af74e458d21f631c6150dd, type: 2}
+  triggerStrategy: {fileID: 11400000, guid: 3238ecbdf8be1334cb8e35984c02f8df, type: 2}
+  itemStrategy: {fileID: 11400000, guid: 3fd8cb0b8f1a1764aba8889337e9cf05, type: 2}
